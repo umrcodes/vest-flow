@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "Vest Flow by UMR",
+  "short_name": "Vest Flow",
+  "homepage_url": "https://trader-umr.com",
+  "version": "0.16.1",
+  "description": "Track Vest premium, deviation from average premium, recorded charts and alerts. Direct public API; no local server.",
+  "permissions": [
+    "storage",
+    "notifications",
+    "scripting",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://next.vestmarkets.com/*",
+    "https://api-gateway.hz.vestmarkets.com/*",
+    "https://ws.hz.vestmarkets.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://next.vestmarkets.com/trade/*"
+      ],
+      "js": [
+        "chart.js",
+        "market.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Open Vest Flow by UMR",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon-32.png",
+      "32": "icon-32.png"
+    }
+  },
+  "icons": {
+    "16": "icon-32.png",
+    "32": "icon-32.png",
+    "48": "icon-192.png",
+    "128": "icon-192.png",
+    "512": "icon.png"
+  },
+  "minimum_chrome_version": "120",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' https://api-gateway.hz.vestmarkets.com wss://ws.hz.vestmarkets.com"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icon-32.png",
+        "vest-mark.svg"
+      ],
+      "matches": [
+        "https://next.vestmarkets.com/*"
+      ]
+    }
+  ]
+}
