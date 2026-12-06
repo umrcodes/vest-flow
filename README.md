@@ -6,7 +6,18 @@ Vest Flow is a read-only Chrome and Edge extension for Vest Markets. It plots th
 
 <img src="docs/images/chart.png" width="377" alt="Dark Vest Flow chart with six numbered callouts. Premium is +9.63 points and deviation is −7.74 points." />
 
-The midpoint was 9.63 points above the index. That premium was 7.74 points below its recent average. The [chart key](docs/guide.md#read-the-chart) explains each number. The screenshots show version 0.16.0 on 11 November 2026. Vest now lists this market as NAS100-PERP.
+## Chart key
+
+| Number | What to look at | How to read it |
+| --- | --- | --- |
+| 1 | Premium | Vest Flow takes the midpoint between the best bid and ask and subtracts Vest’s published index. Here the midpoint is **9.63 points above** the index. |
+| 2 | Deviation | Subtract the recent weighted average premium from the current premium. Here **+9.63 − (+17.37) = −7.74 points**. The market still trades above its index, but the gap is smaller than usual. |
+| 3 | Deviation candles | Read the candles against the **right** scale. The dashed yellow line marks zero, where the premium equals its recent average. |
+| 4 | Price line | The blue line tracks the Vest market price. Read it against the **left** scale. |
+| 5 | Automatic alert distance | The panel calculated **±7.76 points** from recent premium swings and the alert settings in this capture. The distance changes as those inputs change. |
+| 6 | Alert history | Select the bell to review earlier alerts for this market. |
+
+The screenshots show version 0.16.0 on 11 November 2026. Vest now lists this market as NAS100-PERP.
 
 ## Install the beta
 
