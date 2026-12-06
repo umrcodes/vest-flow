@@ -1,10 +1,12 @@
 # Vest Flow by UMR
 
+[Illustrated user guide](docs/guide.md) · [Original walkthrough on Trader UMR](https://www.trader-umr.com/products/vest-flow/)
+
 Vest Flow is a read-only Chrome and Edge extension for Vest Markets. It plots the difference between the market midpoint and its index, shows how far that difference is from its recent average, and can alert on sustained deviations. It uses Vest’s public market feeds directly. Settings and recorded history stay in the browser.
 
-<img src="https://www.trader-umr.com/_astro/vest-flow-0160-nq-ticket.CdOR7vvZ.png" width="506" alt="Vest Flow beside the Vest order ticket, showing a premium of +9.63 points and a deviation of −7.74 points." />
+<img src="docs/images/chart.png" width="377" alt="Dark Vest Flow chart with six numbered callouts. Premium is +9.63 points and deviation is −7.74 points." />
 
-The midpoint was 9.63 points above the index. That premium was 7.74 points below its recent average. Both screenshots on this page show version 0.16.0 from 11 November 2026. Vest now lists the market shown as NAS100-PERP.
+The midpoint was 9.63 points above the index. That premium was 7.74 points below its recent average. The [chart key](docs/guide.md#read-the-chart) explains each number. The screenshots show version 0.16.0 on 11 November 2026. Vest now lists this market as NAS100-PERP.
 
 ## Install the beta
 
@@ -16,7 +18,9 @@ To update, extract the ZIP into the same installation folder, reload the extensi
 
 ### Compact view
 
-<img src="https://www.trader-umr.com/_astro/vest-flow-0160-nq-compact.x4zOepvF_Z1YSzX1.webp" width="278" alt="Compact Vest Flow panel showing deviation and premium side by side, with the chart hidden." />
+<img src="docs/images/compact.png" width="324" alt="Dark compact panel. Callout 1 points to the collapse button and callout 2 points to the age of the reading." />
+
+Use the minus button (1) to collapse the panel. The age beside the market name (2) tells you how fresh the reading is.
 
 ## Test and package
 
